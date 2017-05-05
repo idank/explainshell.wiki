@@ -16,4 +16,4 @@ To enable this, secondary click on omnibox and click on Edit search engines . Th
 
 ![Where to find the settings](https://cloud.githubusercontent.com/assets/1228418/24633012/aeecf132-18c6-11e7-8bbf-f97f59803dfb.png)
 
-Thanks to @Pablohn26 for writing this, https://github.com/idank/explainshell/issues/180
+Thanks to @Pablohn26 for writing this, [idank/explainshell#180](https://github.com/idank/explainshell/issues/180)
