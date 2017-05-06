@@ -8,7 +8,7 @@ To enable this, secondary click on omnibox and click on Edit search engines. The
 
 * First field (customizable): name of the search engine
 * Second field (customizable): word to call that search engine
-* Third field (not customizable): `http://explainshell.com/explain?cmd=%s`
+* Third field (not customizable): `https://explainshell.com/explain?cmd=%s`
 
 ![Where to find the settings](https://cloud.githubusercontent.com/assets/1228418/24633012/aeecf132-18c6-11e7-8bbf-f97f59803dfb.png)
 
